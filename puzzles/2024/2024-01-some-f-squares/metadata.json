@@ -7,11 +7,17 @@
   "slug": "some-f-squares",
   "official_url": "https://www.janestreet.com/puzzles/some-f-squares-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/some-f-squares-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
-  "verified": false,
-  "verification_method": "",
+  "topics": [
+    "exact cover",
+    "integer programming",
+    "pentominoes",
+    "connected components",
+    "combinatorics"
+  ],
+  "difficulty": "advanced",
+  "status": "verified",
+  "verified": true,
+  "verification_method": "Independent exact enumeration of all feasible F-pentomino placements for each bounded common-region sum; the K=24 placement was unique after a blocked-certificate check, aggregate arithmetic was independently checked, and the official final number agreed after the derivation.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"

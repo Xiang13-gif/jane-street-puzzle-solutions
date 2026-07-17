@@ -7,11 +7,16 @@
   "slug": "hall-of-mirrors-2",
   "official_url": "https://www.janestreet.com/puzzles/hall-of-mirrors-2-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/hall-of-mirrors-2-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
+  "topics": [
+    "ray reflection",
+    "visual extraction",
+    "flag semaphore",
+    "meta puzzle"
+  ],
+  "difficulty": "intermediate",
+  "status": "solved",
   "verified": false,
-  "verification_method": "",
+  "verification_method": "Source-image reflection/semaphore interpretation and deterministic message assembly; an official-solution search snippet was unexpectedly exposed before independent decoding was recorded, so this record remains solved rather than verified.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"

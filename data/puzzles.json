@@ -362,13 +362,18 @@
       "official_url": "https://www.janestreet.com/puzzles/knight-moves-5-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/knight-moves-5-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page4/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "researching",
+      "topics": [
+        "3-D knight graph",
+        "dynamic state space",
+        "exact rational arithmetic",
+        "optimization"
+      ],
+      "difficulty": "advanced",
+      "solution_type": "local 3-D transition model; global optimization pending",
       "code_language": "python",
       "verified": false,
-      "verification_method": ""
+      "verification_method": "Exact local 3-D knight and stationary-sinking rules are implemented and tested; no globally exhaustive search or necessary-sink optimality certificate has been established."
     },
     {
       "title": "Hall of Mirrors 2",
@@ -380,13 +385,18 @@
       "official_url": "https://www.janestreet.com/puzzles/hall-of-mirrors-2-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/hall-of-mirrors-2-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page4/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "solved",
+      "topics": [
+        "ray reflection",
+        "visual extraction",
+        "flag semaphore",
+        "meta puzzle"
+      ],
+      "difficulty": "intermediate",
+      "solution_type": "ray-reflection and semaphore message extraction",
       "code_language": "python",
       "verified": false,
-      "verification_method": ""
+      "verification_method": "Source-image reflection/semaphore interpretation and deterministic message assembly; an official-solution search snippet was unexpectedly exposed before independent decoding was recorded, so this record remains solved rather than verified."
     },
     {
       "title": "Some F Squares",
@@ -398,13 +408,19 @@
       "official_url": "https://www.janestreet.com/puzzles/some-f-squares-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/some-f-squares-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page4/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": [
+        "exact cover",
+        "integer programming",
+        "pentominoes",
+        "connected components",
+        "combinatorics"
+      ],
+      "difficulty": "advanced",
+      "solution_type": "exact F-pentomino placement enumeration and component product",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Independent exact enumeration of all feasible F-pentomino placements for each bounded common-region sum; the K=24 placement was unique after a blocked-certificate check, aggregate arithmetic was independently checked, and the official final number agreed after the derivation."
     },
     {
       "title": "Some Off Square",
