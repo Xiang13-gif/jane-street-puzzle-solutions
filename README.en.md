@@ -8,13 +8,13 @@ An unofficial, reproducible archive of independently written English and Simplif
 ## Generated coverage and index
 
 - Total unique puzzles: 50
-- Solved: 3
-- Verified: 10
+- Solved: 4
+- Verified: 12
 - Partial: 1
 - Researching: 0
-- Not started: 36
+- Not started: 33
 - Blocked: 0
-- Overall completion: 26.0%
+- Overall completion: 32.0%
 
 ### 2022
 
@@ -39,9 +39,9 @@ An unofficial, reproducible archive of independently written English and Simplif
 | 2023-05-01 | Game Night! | solved | [EN](./puzzles/2023/2023-05-game-night/README.en.md) | [中文](./puzzles/2023/2023-05-game-night/README.zh-CN.md) | [Python](./puzzles/2023/2023-05-game-night/solution.py) | [Tests](./puzzles/2023/2023-05-game-night/test_solution.py) | [Official](https://www.janestreet.com/puzzles/game-night-index/) |
 | 2023-06-01 | Hooks 9 | partial | [EN](./puzzles/2023/2023-06-hooks-9/README.en.md) | [中文](./puzzles/2023/2023-06-hooks-9/README.zh-CN.md) | [Python](./puzzles/2023/2023-06-hooks-9/solution.py) | [Tests](./puzzles/2023/2023-06-hooks-9/test_solution.py) | [Official](https://www.janestreet.com/puzzles/hooks-9-index/) |
 | 2023-07-01 | Choco Banana | solved | [EN](./puzzles/2023/2023-07-choco-banana/README.en.md) | [中文](./puzzles/2023/2023-07-choco-banana/README.zh-CN.md) | [Python](./puzzles/2023/2023-07-choco-banana/solution.py) | [Tests](./puzzles/2023/2023-07-choco-banana/test_solution.py) | [Official](https://www.janestreet.com/puzzles/choco-banana-index/) |
-| 2023-08-01 | Single-Cross 2 | not_started | [EN](./puzzles/2023/2023-08-single-cross-2/README.en.md) | [中文](./puzzles/2023/2023-08-single-cross-2/README.zh-CN.md) | [Python](./puzzles/2023/2023-08-single-cross-2/solution.py) | [Tests](./puzzles/2023/2023-08-single-cross-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/single-cross-2-index/) |
-| 2023-09-01 | Getting from a to b | not_started | [EN](./puzzles/2023/2023-09-getting-from-a-to-b/README.en.md) | [中文](./puzzles/2023/2023-09-getting-from-a-to-b/README.zh-CN.md) | [Python](./puzzles/2023/2023-09-getting-from-a-to-b/solution.py) | [Tests](./puzzles/2023/2023-09-getting-from-a-to-b/test_solution.py) | [Official](https://www.janestreet.com/puzzles/getting-from-a-to-b-index/) |
-| 2023-10-01 | A Weird Tour | not_started | [EN](./puzzles/2023/2023-10-a-weird-tour/README.en.md) | [中文](./puzzles/2023/2023-10-a-weird-tour/README.zh-CN.md) | [Python](./puzzles/2023/2023-10-a-weird-tour/solution.py) | [Tests](./puzzles/2023/2023-10-a-weird-tour/test_solution.py) | [Official](https://www.janestreet.com/puzzles/a-weird-tour-index/) |
+| 2023-08-01 | Single-Cross 2 | verified | [EN](./puzzles/2023/2023-08-single-cross-2/README.en.md) | [中文](./puzzles/2023/2023-08-single-cross-2/README.zh-CN.md) | [Python](./puzzles/2023/2023-08-single-cross-2/solution.py) | [Tests](./puzzles/2023/2023-08-single-cross-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/single-cross-2-index/) |
+| 2023-09-01 | Getting from a to b | solved | [EN](./puzzles/2023/2023-09-getting-from-a-to-b/README.en.md) | [中文](./puzzles/2023/2023-09-getting-from-a-to-b/README.zh-CN.md) | [Python](./puzzles/2023/2023-09-getting-from-a-to-b/solution.py) | [Tests](./puzzles/2023/2023-09-getting-from-a-to-b/test_solution.py) | [Official](https://www.janestreet.com/puzzles/getting-from-a-to-b-index/) |
+| 2023-10-01 | A Weird Tour | verified | [EN](./puzzles/2023/2023-10-a-weird-tour/README.en.md) | [中文](./puzzles/2023/2023-10-a-weird-tour/README.zh-CN.md) | [Python](./puzzles/2023/2023-10-a-weird-tour/solution.py) | [Tests](./puzzles/2023/2023-10-a-weird-tour/test_solution.py) | [Official](https://www.janestreet.com/puzzles/a-weird-tour-index/) |
 | 2023-11-01 | Knight Moves 5 | not_started | [EN](./puzzles/2023/2023-11-knight-moves-5/README.en.md) | [中文](./puzzles/2023/2023-11-knight-moves-5/README.zh-CN.md) | [Python](./puzzles/2023/2023-11-knight-moves-5/solution.py) | [Tests](./puzzles/2023/2023-11-knight-moves-5/test_solution.py) | [Official](https://www.janestreet.com/puzzles/knight-moves-5-index/) |
 | 2023-12-01 | Hall of Mirrors 2 | not_started | [EN](./puzzles/2023/2023-12-hall-of-mirrors-2/README.en.md) | [中文](./puzzles/2023/2023-12-hall-of-mirrors-2/README.zh-CN.md) | [Python](./puzzles/2023/2023-12-hall-of-mirrors-2/solution.py) | [Tests](./puzzles/2023/2023-12-hall-of-mirrors-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/hall-of-mirrors-2-index/) |
 

@@ -293,13 +293,18 @@
       "official_url": "https://www.janestreet.com/puzzles/single-cross-2-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/single-cross-2-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page4/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": [
+        "geometric probability",
+        "spherical integration",
+        "lattice crossings",
+        "optimization"
+      ],
+      "difficulty": "advanced",
+      "solution_type": "exact spherical-moment optimization with rigorous long-length bound and directional cross-check",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Exact spherical-moment optimization for D <= 1 and a first-octant change-of-variables proof that P(D) <= 3/(2*pi*D) for every D >= 1; deterministic Gauss-Legendre corroboration and post-derivation agreement with the published final pair."
     },
     {
       "title": "Getting from a to b",
@@ -311,13 +316,18 @@
       "official_url": "https://www.janestreet.com/puzzles/getting-from-a-to-b-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/getting-from-a-to-b-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page4/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "solved",
+      "topics": [
+        "number theory",
+        "divisor functions",
+        "integer exponents",
+        "exhaustive search"
+      ],
+      "difficulty": "hard",
+      "solution_type": "exact number-theoretic structural search",
       "code_language": "python",
       "verified": false,
-      "verification_method": ""
+      "verification_method": "Exact divisor-count proof, exhaustive structural search over bounded exponent-gcd cases, and direct enumeration for n = 2, 3, and 4; not independently verified because the official solution was consulted when it was opened before this derivation was recorded."
     },
     {
       "title": "A Weird Tour",
@@ -329,13 +339,18 @@
       "official_url": "https://www.janestreet.com/puzzles/a-weird-tour-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/a-weird-tour-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page4/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": [
+        "wordplay",
+        "vowel permutations",
+        "symmetric group",
+        "meta extraction"
+      ],
+      "difficulty": "intermediate",
+      "solution_type": "vowel-permutation route reconstruction and meta extraction",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Independent vowel-order derivation; exhaustive enumeration of all 120 vowel permutations; deterministic checks of the ten distinct swaps, eleven destination signatures, and GROUP ELEMENT extraction. No official solution was consulted."
     },
     {
       "title": "Knight Moves 5",

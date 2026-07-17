@@ -7,11 +7,16 @@
   "slug": "a-weird-tour",
   "official_url": "https://www.janestreet.com/puzzles/a-weird-tour-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/a-weird-tour-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
-  "verified": false,
-  "verification_method": "",
+  "topics": [
+    "wordplay",
+    "vowel permutations",
+    "symmetric group",
+    "meta extraction"
+  ],
+  "difficulty": "intermediate",
+  "status": "verified",
+  "verified": true,
+  "verification_method": "Independent vowel-order derivation; exhaustive enumeration of all 120 vowel permutations; deterministic checks of the ten distinct swaps, eleven destination signatures, and GROUP ELEMENT extraction. No official solution was consulted.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"
