@@ -6,11 +6,12 @@
 
 ## Status
 
-- Solution status: not_started
-- Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Solution status: verified
+- Verification status: verified
+- Implementation: Python Decimal equilibrium solver with CDF, payoff, and renewal-series checks.
+- Test status: deterministic puzzle tests pass.
 
 ## Disclaimer
 
-This is an unofficial, independently written solution record. Jane Street puzzle titles and original materials belong to Jane Street.
+This is an unofficial, independently written solution. Jane Street puzzle
+titles and original materials belong to Jane Street.

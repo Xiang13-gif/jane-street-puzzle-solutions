@@ -7,11 +7,16 @@
   "slug": "twenty-four-seven-four-in-one",
   "official_url": "https://www.janestreet.com/puzzles/twenty-four-seven-four-in-one-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/twenty-four-seven-four-in-one-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
-  "verified": false,
-  "verification_method": "",
+  "topics": [
+    "constraint satisfaction",
+    "combinatorics",
+    "logic grid",
+    "connected components"
+  ],
+  "difficulty": "advanced",
+  "status": "verified",
+  "verified": true,
+  "verification_method": "Exact finite constraint search; independent board validation of all local rules and empty components; post-derivation comparison with the published final answer.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"

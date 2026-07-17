@@ -6,10 +6,10 @@
 
 ## Status
 
-- Solution status: not_started
-- Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Solution status: verified
+- Verification status: verified
+- Implementation: dependency-free Python constraint propagation and exact search; see `solution.py`.
+- Test status: `pytest puzzles/2023/2023-02-twenty-four-seven-four-in-one/test_solution.py` (5 deterministic tests).
 
 ## Disclaimer
 

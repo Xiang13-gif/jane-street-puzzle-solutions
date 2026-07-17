@@ -10,3 +10,6 @@
 8. Add deterministic tests where computation is useful and run all validations before completion.
 9. Work in manageable chronological batches.
 10. Show test and validation results honestly.
+11. If an official answer or solution is consulted after research begins, record that timing and use a conservative status; agreement with it is not independent proof by itself.
+12. Keep generated indexes and machine-readable metadata synchronized with every completed puzzle change.
+13. Do not retain a complete transcription of official puzzle inputs (including reconstructible grid, word-list, or image data) unless permission and licensing have been documented; prefer original abstractions or clearly limited certificates.

@@ -6,10 +6,10 @@
 
 ## Status
 
-- Solution status: not_started
+- Solution status: solved
 - Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Implementation: Python diagonal-lattice enumerator and binomial counter.
+- Test status: deterministic boundary, distribution, and answer tests pass; source-informed model remains unverified.
 
 ## Disclaimer
 

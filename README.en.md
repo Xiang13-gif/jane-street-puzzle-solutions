@@ -8,13 +8,13 @@ An unofficial, reproducible archive of independently written English and Simplif
 ## Generated coverage and index
 
 - Total unique puzzles: 50
-- Solved: 0
-- Verified: 7
-- Partial: 0
+- Solved: 3
+- Verified: 10
+- Partial: 1
 - Researching: 0
-- Not started: 43
+- Not started: 36
 - Blocked: 0
-- Overall completion: 14.0%
+- Overall completion: 26.0%
 
 ### 2022
 
@@ -32,13 +32,13 @@ An unofficial, reproducible archive of independently written English and Simplif
 
 | Date | Puzzle | Status | English | 中文 | Code | Tests | Official |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2023-01-01 | Lesses More | not_started | [EN](./puzzles/2023/2023-01-lesses-more/README.en.md) | [中文](./puzzles/2023/2023-01-lesses-more/README.zh-CN.md) | [Python](./puzzles/2023/2023-01-lesses-more/solution.py) | [Tests](./puzzles/2023/2023-01-lesses-more/test_solution.py) | [Official](https://www.janestreet.com/puzzles/lesses-more-index/) |
-| 2023-02-01 | Twenty Four Seven (Four-in-One) | not_started | [EN](./puzzles/2023/2023-02-twenty-four-seven-four-in-one/README.en.md) | [中文](./puzzles/2023/2023-02-twenty-four-seven-four-in-one/README.zh-CN.md) | [Python](./puzzles/2023/2023-02-twenty-four-seven-four-in-one/solution.py) | [Tests](./puzzles/2023/2023-02-twenty-four-seven-four-in-one/test_solution.py) | [Official](https://www.janestreet.com/puzzles/twenty-four-seven-four-in-one-index/) |
-| 2023-03-01 | Robot Long Jump | not_started | [EN](./puzzles/2023/2023-03-robot-long-jump/README.en.md) | [中文](./puzzles/2023/2023-03-robot-long-jump/README.zh-CN.md) | [Python](./puzzles/2023/2023-03-robot-long-jump/solution.py) | [Tests](./puzzles/2023/2023-03-robot-long-jump/test_solution.py) | [Official](https://www.janestreet.com/puzzles/robot-long-jump-index/) |
-| 2023-04-01 | Arc-edge Acreage | not_started | [EN](./puzzles/2023/2023-04-arc-edge-acreage/README.en.md) | [中文](./puzzles/2023/2023-04-arc-edge-acreage/README.zh-CN.md) | [Python](./puzzles/2023/2023-04-arc-edge-acreage/solution.py) | [Tests](./puzzles/2023/2023-04-arc-edge-acreage/test_solution.py) | [Official](https://www.janestreet.com/puzzles/arc-edge-acreage-index/) |
-| 2023-05-01 | Game Night! | not_started | [EN](./puzzles/2023/2023-05-game-night/README.en.md) | [中文](./puzzles/2023/2023-05-game-night/README.zh-CN.md) | [Python](./puzzles/2023/2023-05-game-night/solution.py) | [Tests](./puzzles/2023/2023-05-game-night/test_solution.py) | [Official](https://www.janestreet.com/puzzles/game-night-index/) |
-| 2023-06-01 | Hooks 9 | not_started | [EN](./puzzles/2023/2023-06-hooks-9/README.en.md) | [中文](./puzzles/2023/2023-06-hooks-9/README.zh-CN.md) | [Python](./puzzles/2023/2023-06-hooks-9/solution.py) | [Tests](./puzzles/2023/2023-06-hooks-9/test_solution.py) | [Official](https://www.janestreet.com/puzzles/hooks-9-index/) |
-| 2023-07-01 | Choco Banana | not_started | [EN](./puzzles/2023/2023-07-choco-banana/README.en.md) | [中文](./puzzles/2023/2023-07-choco-banana/README.zh-CN.md) | [Python](./puzzles/2023/2023-07-choco-banana/solution.py) | [Tests](./puzzles/2023/2023-07-choco-banana/test_solution.py) | [Official](https://www.janestreet.com/puzzles/choco-banana-index/) |
+| 2023-01-01 | Lesses More | verified | [EN](./puzzles/2023/2023-01-lesses-more/README.en.md) | [中文](./puzzles/2023/2023-01-lesses-more/README.zh-CN.md) | [Python](./puzzles/2023/2023-01-lesses-more/solution.py) | [Tests](./puzzles/2023/2023-01-lesses-more/test_solution.py) | [Official](https://www.janestreet.com/puzzles/lesses-more-index/) |
+| 2023-02-01 | Twenty Four Seven (Four-in-One) | verified | [EN](./puzzles/2023/2023-02-twenty-four-seven-four-in-one/README.en.md) | [中文](./puzzles/2023/2023-02-twenty-four-seven-four-in-one/README.zh-CN.md) | [Python](./puzzles/2023/2023-02-twenty-four-seven-four-in-one/solution.py) | [Tests](./puzzles/2023/2023-02-twenty-four-seven-four-in-one/test_solution.py) | [Official](https://www.janestreet.com/puzzles/twenty-four-seven-four-in-one-index/) |
+| 2023-03-01 | Robot Long Jump | verified | [EN](./puzzles/2023/2023-03-robot-long-jump/README.en.md) | [中文](./puzzles/2023/2023-03-robot-long-jump/README.zh-CN.md) | [Python](./puzzles/2023/2023-03-robot-long-jump/solution.py) | [Tests](./puzzles/2023/2023-03-robot-long-jump/test_solution.py) | [Official](https://www.janestreet.com/puzzles/robot-long-jump-index/) |
+| 2023-04-01 | Arc-edge Acreage | solved | [EN](./puzzles/2023/2023-04-arc-edge-acreage/README.en.md) | [中文](./puzzles/2023/2023-04-arc-edge-acreage/README.zh-CN.md) | [Python](./puzzles/2023/2023-04-arc-edge-acreage/solution.py) | [Tests](./puzzles/2023/2023-04-arc-edge-acreage/test_solution.py) | [Official](https://www.janestreet.com/puzzles/arc-edge-acreage-index/) |
+| 2023-05-01 | Game Night! | solved | [EN](./puzzles/2023/2023-05-game-night/README.en.md) | [中文](./puzzles/2023/2023-05-game-night/README.zh-CN.md) | [Python](./puzzles/2023/2023-05-game-night/solution.py) | [Tests](./puzzles/2023/2023-05-game-night/test_solution.py) | [Official](https://www.janestreet.com/puzzles/game-night-index/) |
+| 2023-06-01 | Hooks 9 | partial | [EN](./puzzles/2023/2023-06-hooks-9/README.en.md) | [中文](./puzzles/2023/2023-06-hooks-9/README.zh-CN.md) | [Python](./puzzles/2023/2023-06-hooks-9/solution.py) | [Tests](./puzzles/2023/2023-06-hooks-9/test_solution.py) | [Official](https://www.janestreet.com/puzzles/hooks-9-index/) |
+| 2023-07-01 | Choco Banana | solved | [EN](./puzzles/2023/2023-07-choco-banana/README.en.md) | [中文](./puzzles/2023/2023-07-choco-banana/README.zh-CN.md) | [Python](./puzzles/2023/2023-07-choco-banana/solution.py) | [Tests](./puzzles/2023/2023-07-choco-banana/test_solution.py) | [Official](https://www.janestreet.com/puzzles/choco-banana-index/) |
 | 2023-08-01 | Single-Cross 2 | not_started | [EN](./puzzles/2023/2023-08-single-cross-2/README.en.md) | [中文](./puzzles/2023/2023-08-single-cross-2/README.zh-CN.md) | [Python](./puzzles/2023/2023-08-single-cross-2/solution.py) | [Tests](./puzzles/2023/2023-08-single-cross-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/single-cross-2-index/) |
 | 2023-09-01 | Getting from a to b | not_started | [EN](./puzzles/2023/2023-09-getting-from-a-to-b/README.en.md) | [中文](./puzzles/2023/2023-09-getting-from-a-to-b/README.zh-CN.md) | [Python](./puzzles/2023/2023-09-getting-from-a-to-b/solution.py) | [Tests](./puzzles/2023/2023-09-getting-from-a-to-b/test_solution.py) | [Official](https://www.janestreet.com/puzzles/getting-from-a-to-b-index/) |
 | 2023-10-01 | A Weird Tour | not_started | [EN](./puzzles/2023/2023-10-a-weird-tour/README.en.md) | [中文](./puzzles/2023/2023-10-a-weird-tour/README.zh-CN.md) | [Python](./puzzles/2023/2023-10-a-weird-tour/solution.py) | [Tests](./puzzles/2023/2023-10-a-weird-tour/test_solution.py) | [Official](https://www.janestreet.com/puzzles/a-weird-tour-index/) |

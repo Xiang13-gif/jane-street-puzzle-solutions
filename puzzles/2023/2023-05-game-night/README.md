@@ -6,10 +6,10 @@
 
 ## Status
 
-- Solution status: not_started
+- Solution status: solved
 - Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Implementation: Python derived-mask binary-decoding certificate.
+- Test status: deterministic recursive-extraction certificate tests pass; source derivation remains unverified.
 
 ## Disclaimer
 

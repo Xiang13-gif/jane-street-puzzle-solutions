@@ -150,13 +150,13 @@
       "official_url": "https://www.janestreet.com/puzzles/lesses-more-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/lesses-more-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["Ducci sequence", "absolute differences", "linear dynamics", "Tribonacci sequence"],
+      "difficulty": "advanced",
+      "solution_type": "exact integer absolute-difference dynamics with modular branch certificate",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Exact integer replay gives 44 squares; a finite two-branch modular lattice certificate rules out every 45-square start under the cap and finds the least-sum maximal tuple; post-derivation comparison with the official final answer agreed."
     },
     {
       "title": "Twenty Four Seven (Four-in-One)",
@@ -168,13 +168,18 @@
       "official_url": "https://www.janestreet.com/puzzles/twenty-four-seven-four-in-one-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/twenty-four-seven-four-in-one-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": [
+        "constraint satisfaction",
+        "combinatorics",
+        "logic grid",
+        "connected components"
+      ],
+      "difficulty": "advanced",
+      "solution_type": "constraint propagation and exact search",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Exact finite constraint search; independent board validation of all local rules and empty components; post-derivation comparison with the published final answer."
     },
     {
       "title": "Robot Long Jump",
@@ -186,13 +191,13 @@
       "official_url": "https://www.janestreet.com/puzzles/robot-long-jump-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/robot-long-jump-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["game theory", "Nash equilibrium", "optimal stopping", "probability", "renewal process"],
+      "difficulty": "advanced",
+      "solution_type": "symmetric optimal-stopping equilibrium and renewal analysis",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Independent symmetric-equilibrium derivation; high-precision bisection and Newton roots agree; a renewal-series calculation confirms the positive-score probability; payoff-sign checks establish the threshold best response; post-derivation comparison with the published decimal."
     },
     {
       "title": "Arc-edge Acreage",
@@ -204,13 +209,13 @@
       "official_url": "https://www.janestreet.com/puzzles/arc-edge-acreage-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/arc-edge-acreage-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page4/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "solved",
+      "topics": ["geometry", "quarter circles", "planar graph", "combinatorics", "exhaustive enumeration"],
+      "difficulty": "advanced",
+      "solution_type": "diagonal-lattice enumeration and balanced arc counting",
       "code_language": "python",
       "verified": false,
-      "verification_method": ""
+      "verification_method": "Exact diagonal-lattice enumeration and balanced binomial counting reproduce the recorded count, but the source solution was consulted during model selection; this record is therefore solved rather than independently verified."
     },
     {
       "title": "Game Night!",
@@ -222,13 +227,13 @@
       "official_url": "https://www.janestreet.com/puzzles/game-night-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/game-night-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page4/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "solved",
+      "topics": ["wordplay", "binary encoding", "Codenames", "Scrabble", "recursive extraction"],
+      "difficulty": "intermediate",
+      "solution_type": "recursive binary property decoding",
       "code_language": "python",
       "verified": false,
-      "verification_method": ""
+      "verification_method": "The recorded derived masks decode consistently and were manually checked against the source puzzle, but the final residual-row observation followed consultation of the published solution; this record is solved rather than independently verified."
     },
     {
       "title": "Hooks 9",
@@ -240,13 +245,19 @@
       "official_url": "https://www.janestreet.com/puzzles/hooks-9-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/hooks-9-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page4/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "partial",
+      "topics": [
+        "constraint satisfaction",
+        "greatest common divisors",
+        "digit runs",
+        "nested hooks",
+        "exhaustive search"
+      ],
+      "difficulty": "advanced",
+      "solution_type": "constraint search for a documented nested hook partition",
       "code_language": "python",
       "verified": false,
-      "verification_method": ""
+      "verification_method": "The standard-library search exhaustively checks all 2,880 capacity-compatible digit assignments for the documented candidate partition and verifies the GCD, connectivity, 2-by-2, and empty-component conditions; global partition uniqueness was not independently enumerated."
     },
     {
       "title": "Choco Banana",
@@ -258,13 +269,19 @@
       "official_url": "https://www.janestreet.com/puzzles/choco-banana-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/choco-banana-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page4/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "solved",
+      "topics": [
+        "grid puzzle",
+        "connected components",
+        "constraint satisfaction",
+        "polyominoes",
+        "Boolean modelling"
+      ],
+      "difficulty": "advanced",
+      "solution_type": "finite Boolean-region constraint model and certificate checker",
       "code_language": "python",
       "verified": false,
-      "verification_method": ""
+      "verification_method": "A local uncommitted Z3 finite Boolean-region model found the candidate and returned unsatisfiable after the full 240-cell grid was blocked; a separate standard-library certificate checker recomputes component shapes, row counts, and the product. The official coordinate-and-number map is not retained, so the search is not reproducible from this repository and status remains solved."
     },
     {
       "title": "Single-Cross 2",
