@@ -9,18 +9,18 @@
 
 - 独立题目总数: 50
 - 已解出: 0
-- 已验证: 1
+- 已验证: 2
 - 部分完成: 0
 - 研究中: 0
-- 未开始: 49
+- 未开始: 48
 - 受阻: 0
-- 总体完成率: 2.0%
+- 总体完成率: 4.0%
 
 ### 2022
 
 | 日期 | 题目 | 状态 | English | 中文 | Code | Tests | Official |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2022-06-01 | Block Party 4 | not_started | [EN](./puzzles/2022/2022-06-block-party-4/README.en.md) | [中文](./puzzles/2022/2022-06-block-party-4/README.zh-CN.md) | [Python](./puzzles/2022/2022-06-block-party-4/solution.py) | [Tests](./puzzles/2022/2022-06-block-party-4/test_solution.py) | [Official](https://www.janestreet.com/puzzles/block-party-4-index/) |
+| 2022-06-01 | Block Party 4 | verified | [EN](./puzzles/2022/2022-06-block-party-4/README.en.md) | [中文](./puzzles/2022/2022-06-block-party-4/README.zh-CN.md) | [Python](./puzzles/2022/2022-06-block-party-4/solution.py) | [Tests](./puzzles/2022/2022-06-block-party-4/test_solution.py) | [Official](https://www.janestreet.com/puzzles/block-party-4-index/) |
 | 2022-07-01 | Andy's Morning Stroll | verified | [EN](./puzzles/2022/2022-07-andy-s-morning-stroll/README.en.md) | [中文](./puzzles/2022/2022-07-andy-s-morning-stroll/README.zh-CN.md) | [Python](./puzzles/2022/2022-07-andy-s-morning-stroll/solution.py) | [Tests](./puzzles/2022/2022-07-andy-s-morning-stroll/test_solution.py) | [Official](https://www.janestreet.com/puzzles/andys-morning-stroll-index/) |
 | 2022-08-01 | New York Minute | not_started | [EN](./puzzles/2022/2022-08-new-york-minute/README.en.md) | [中文](./puzzles/2022/2022-08-new-york-minute/README.zh-CN.md) | [Python](./puzzles/2022/2022-08-new-york-minute/solution.py) | [Tests](./puzzles/2022/2022-08-new-york-minute/test_solution.py) | [Official](https://www.janestreet.com/puzzles/new-york-minute-index/) |
 | 2022-09-01 | Pair Dance 2 | not_started | [EN](./puzzles/2022/2022-09-pair-dance-2/README.en.md) | [中文](./puzzles/2022/2022-09-pair-dance-2/README.zh-CN.md) | [Python](./puzzles/2022/2022-09-pair-dance-2/solution.py) | [Tests](./puzzles/2022/2022-09-pair-dance-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/pair-dance-2-index/) |

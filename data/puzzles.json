@@ -19,13 +19,13 @@
       "official_url": "https://www.janestreet.com/puzzles/block-party-4-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/block-party-4-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["constraint satisfaction", "grid puzzle", "backtracking"],
+      "difficulty": "advanced",
+      "solution_type": "constraint propagation and exact search",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Independent constraint-satisfaction search; every region and distance rule checked against the returned grid; post-derivation comparison with the official final value."
     },
     {
       "title": "Andy's Morning Stroll",

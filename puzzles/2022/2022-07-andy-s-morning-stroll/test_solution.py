@@ -1,9 +1,15 @@
 from fractions import Fraction
+import importlib.util
 from pathlib import Path
-import sys
 
-sys.path.insert(0, str(Path(__file__).parent))
-from solution import START, first_return_probabilities, neighbors, probability_exceeds_ball_expectation
+SPEC = importlib.util.spec_from_file_location("andys_morning_stroll_solution", Path(__file__).with_name("solution.py"))
+assert SPEC and SPEC.loader
+MODULE = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+START = MODULE.START
+first_return_probabilities = MODULE.first_return_probabilities
+neighbors = MODULE.neighbors
+probability_exceeds_ball_expectation = MODULE.probability_exceeds_ball_expectation
 
 
 def test_honeycomb_adjacency_is_symmetric_and_cubic() -> None:
