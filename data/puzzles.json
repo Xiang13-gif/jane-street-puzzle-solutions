@@ -60,13 +60,13 @@
       "official_url": "https://www.janestreet.com/puzzles/new-york-minute-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/new-york-minute-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["word search", "metric prefixes", "substitution cipher", "extraction"],
+      "difficulty": "advanced",
+      "solution_type": "cipher reversal and exhaustive word-search verification",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Programmatic reversal of the metric-prefix substitution; unique placement checks for all 23 entries; deterministic extraction; post-derivation comparison with the official final location."
     },
     {
       "title": "Pair Dance 2",
