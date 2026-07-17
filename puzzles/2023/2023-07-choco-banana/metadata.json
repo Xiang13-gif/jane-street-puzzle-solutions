@@ -7,11 +7,17 @@
   "slug": "choco-banana",
   "official_url": "https://www.janestreet.com/puzzles/choco-banana-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/choco-banana-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
+  "topics": [
+    "grid puzzle",
+    "connected components",
+    "constraint satisfaction",
+    "polyominoes",
+    "Boolean modelling"
+  ],
+  "difficulty": "advanced",
+  "status": "solved",
   "verified": false,
-  "verification_method": "",
+  "verification_method": "A local uncommitted Z3 finite Boolean-region model found the candidate and returned unsatisfiable after the full 240-cell grid was blocked; a separate standard-library certificate checker recomputes component shapes, row counts, and the product. The official coordinate-and-number map is not retained, so the search is not reproducible from this repository and status remains solved.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"

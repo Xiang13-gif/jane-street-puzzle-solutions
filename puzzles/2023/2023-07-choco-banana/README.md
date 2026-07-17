@@ -6,11 +6,11 @@
 
 ## Status
 
-- Solution status: not_started
+- Solution status: solved
 - Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Implementation: Python certificate checker; see `solution.py`.
+- Test status: deterministic rule and answer-extraction tests included.
 
 ## Disclaimer
 
-This is an unofficial, independently written solution record. Jane Street puzzle titles and original materials belong to Jane Street.
+This is an unofficial, independently written solution. Jane Street puzzle titles and original materials belong to Jane Street.

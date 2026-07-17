@@ -2,8 +2,15 @@
 
 ## Status
 
-No independent research has been recorded yet.
+The category masks, standard Scrabble-score parity mask, and word-length mask
+were independently recomputed and mechanically decoded. They produce three
+successive instructions and isolate the final all-zero row. The first two
+instructions were obtained before consulting the published solution; afterward
+the residual-row extraction was recomputed from the source puzzle and compared
+with the published final answer.
 
 ## Copyright boundary
 
-Do not paste the official statement, images, or official solution here. Record original observations, assumptions, and reproducible checks only.
+No official image or word-board transcription is stored. The implementation
+contains only derived binary masks and extracted middle-letter data, rather
+than original puzzle material or official explanatory prose.
