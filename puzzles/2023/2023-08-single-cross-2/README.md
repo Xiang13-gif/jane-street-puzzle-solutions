@@ -6,10 +6,10 @@
 
 ## Status
 
-- Solution status: not_started
-- Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Solution status: verified
+- Verification status: verified
+- Implementation: exact spherical-moment optimization, rigorous long-length bound, and deterministic spherical quadrature; see `solution.py`.
+- Test status: deterministic puzzle-specific tests included.
 
 ## Disclaimer
 

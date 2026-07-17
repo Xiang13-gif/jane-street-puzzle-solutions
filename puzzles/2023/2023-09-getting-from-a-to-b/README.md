@@ -6,11 +6,11 @@
 
 ## Status
 
-- Solution status: not_started
+- Solution status: solved
 - Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Implementation: exact, standard-library Python structural-search certificate in `solution.py`.
+- Test status: deterministic puzzle tests cover the formula, small direct enumerations, and the final certificate.
 
 ## Disclaimer
 
-This is an unofficial, independently written solution record. Jane Street puzzle titles and original materials belong to Jane Street.
+This is an unofficial, independently written solution record. Jane Street puzzle titles and original materials belong to Jane Street. The official solution was opened before this derivation was recorded, so this entry is deliberately not marked verified.

@@ -7,11 +7,16 @@
   "slug": "single-cross-2",
   "official_url": "https://www.janestreet.com/puzzles/single-cross-2-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/single-cross-2-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
-  "verified": false,
-  "verification_method": "",
+  "topics": [
+    "geometric probability",
+    "spherical integration",
+    "lattice crossings",
+    "optimization"
+  ],
+  "difficulty": "advanced",
+  "status": "verified",
+  "verified": true,
+  "verification_method": "Exact spherical-moment optimization for D <= 1 and a first-octant change-of-variables proof that P(D) <= 3/(2*pi*D) for every D >= 1; deterministic Gauss-Legendre corroboration and post-derivation agreement with the published final pair.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"

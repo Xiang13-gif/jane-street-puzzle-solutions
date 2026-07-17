@@ -7,11 +7,16 @@
   "slug": "getting-from-a-to-b",
   "official_url": "https://www.janestreet.com/puzzles/getting-from-a-to-b-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/getting-from-a-to-b-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
+  "topics": [
+    "number theory",
+    "divisor functions",
+    "integer exponents",
+    "exhaustive search"
+  ],
+  "difficulty": "hard",
+  "status": "solved",
   "verified": false,
-  "verification_method": "",
+  "verification_method": "Exact divisor-count proof, exhaustive structural search over bounded exponent-gcd cases, and direct enumeration for n = 2, 3, and 4; not independently verified because the official solution was consulted when it was opened before this derivation was recorded.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"

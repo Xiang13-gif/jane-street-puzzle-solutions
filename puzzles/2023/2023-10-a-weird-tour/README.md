@@ -6,11 +6,11 @@
 
 ## Status
 
-- Solution status: not_started
-- Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Solution status: verified
+- Verification status: verified
+- Implementation: Python exact vowel-permutation certificate; see `solution.py`.
+- Test status: deterministic route, extraction, and invalid-input tests pass.
 
 ## Disclaimer
 
-This is an unofficial, independently written solution record. Jane Street puzzle titles and original materials belong to Jane Street.
+This is an unofficial, independently written solution. Jane Street puzzle titles and original materials belong to Jane Street.
