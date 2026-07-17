@@ -9,24 +9,24 @@ An unofficial, reproducible archive of independently written English and Simplif
 
 - Total unique puzzles: 50
 - Solved: 0
-- Verified: 1
+- Verified: 7
 - Partial: 0
 - Researching: 0
-- Not started: 49
+- Not started: 43
 - Blocked: 0
-- Overall completion: 2.0%
+- Overall completion: 14.0%
 
 ### 2022
 
 | Date | Puzzle | Status | English | 中文 | Code | Tests | Official |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2022-06-01 | Block Party 4 | not_started | [EN](./puzzles/2022/2022-06-block-party-4/README.en.md) | [中文](./puzzles/2022/2022-06-block-party-4/README.zh-CN.md) | [Python](./puzzles/2022/2022-06-block-party-4/solution.py) | [Tests](./puzzles/2022/2022-06-block-party-4/test_solution.py) | [Official](https://www.janestreet.com/puzzles/block-party-4-index/) |
+| 2022-06-01 | Block Party 4 | verified | [EN](./puzzles/2022/2022-06-block-party-4/README.en.md) | [中文](./puzzles/2022/2022-06-block-party-4/README.zh-CN.md) | [Python](./puzzles/2022/2022-06-block-party-4/solution.py) | [Tests](./puzzles/2022/2022-06-block-party-4/test_solution.py) | [Official](https://www.janestreet.com/puzzles/block-party-4-index/) |
 | 2022-07-01 | Andy's Morning Stroll | verified | [EN](./puzzles/2022/2022-07-andy-s-morning-stroll/README.en.md) | [中文](./puzzles/2022/2022-07-andy-s-morning-stroll/README.zh-CN.md) | [Python](./puzzles/2022/2022-07-andy-s-morning-stroll/solution.py) | [Tests](./puzzles/2022/2022-07-andy-s-morning-stroll/test_solution.py) | [Official](https://www.janestreet.com/puzzles/andys-morning-stroll-index/) |
-| 2022-08-01 | New York Minute | not_started | [EN](./puzzles/2022/2022-08-new-york-minute/README.en.md) | [中文](./puzzles/2022/2022-08-new-york-minute/README.zh-CN.md) | [Python](./puzzles/2022/2022-08-new-york-minute/solution.py) | [Tests](./puzzles/2022/2022-08-new-york-minute/test_solution.py) | [Official](https://www.janestreet.com/puzzles/new-york-minute-index/) |
-| 2022-09-01 | Pair Dance 2 | not_started | [EN](./puzzles/2022/2022-09-pair-dance-2/README.en.md) | [中文](./puzzles/2022/2022-09-pair-dance-2/README.zh-CN.md) | [Python](./puzzles/2022/2022-09-pair-dance-2/solution.py) | [Tests](./puzzles/2022/2022-09-pair-dance-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/pair-dance-2-index/) |
-| 2022-10-01 | The Marshy Mess | not_started | [EN](./puzzles/2022/2022-10-the-marshy-mess/README.en.md) | [中文](./puzzles/2022/2022-10-the-marshy-mess/README.zh-CN.md) | [Python](./puzzles/2022/2022-10-the-marshy-mess/solution.py) | [Tests](./puzzles/2022/2022-10-the-marshy-mess/test_solution.py) | [Official](https://www.janestreet.com/puzzles/the-marshy-mess-index/) |
-| 2022-11-01 | 'Pent-up' Frustration 2 | not_started | [EN](./puzzles/2022/2022-11-pent-up-frustration-2/README.en.md) | [中文](./puzzles/2022/2022-11-pent-up-frustration-2/README.zh-CN.md) | [Python](./puzzles/2022/2022-11-pent-up-frustration-2/solution.py) | [Tests](./puzzles/2022/2022-11-pent-up-frustration-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/pent-up-frustration-2-index/) |
-| 2022-12-01 | Die Agony | not_started | [EN](./puzzles/2022/2022-12-die-agony/README.en.md) | [中文](./puzzles/2022/2022-12-die-agony/README.zh-CN.md) | [Python](./puzzles/2022/2022-12-die-agony/solution.py) | [Tests](./puzzles/2022/2022-12-die-agony/test_solution.py) | [Official](https://www.janestreet.com/puzzles/die-agony-index/) |
+| 2022-08-01 | New York Minute | verified | [EN](./puzzles/2022/2022-08-new-york-minute/README.en.md) | [中文](./puzzles/2022/2022-08-new-york-minute/README.zh-CN.md) | [Python](./puzzles/2022/2022-08-new-york-minute/solution.py) | [Tests](./puzzles/2022/2022-08-new-york-minute/test_solution.py) | [Official](https://www.janestreet.com/puzzles/new-york-minute-index/) |
+| 2022-09-01 | Pair Dance 2 | verified | [EN](./puzzles/2022/2022-09-pair-dance-2/README.en.md) | [中文](./puzzles/2022/2022-09-pair-dance-2/README.zh-CN.md) | [Python](./puzzles/2022/2022-09-pair-dance-2/solution.py) | [Tests](./puzzles/2022/2022-09-pair-dance-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/pair-dance-2-index/) |
+| 2022-10-01 | The Marshy Mess | verified | [EN](./puzzles/2022/2022-10-the-marshy-mess/README.en.md) | [中文](./puzzles/2022/2022-10-the-marshy-mess/README.zh-CN.md) | [Python](./puzzles/2022/2022-10-the-marshy-mess/solution.py) | [Tests](./puzzles/2022/2022-10-the-marshy-mess/test_solution.py) | [Official](https://www.janestreet.com/puzzles/the-marshy-mess-index/) |
+| 2022-11-01 | 'Pent-up' Frustration 2 | verified | [EN](./puzzles/2022/2022-11-pent-up-frustration-2/README.en.md) | [中文](./puzzles/2022/2022-11-pent-up-frustration-2/README.zh-CN.md) | [Python](./puzzles/2022/2022-11-pent-up-frustration-2/solution.py) | [Tests](./puzzles/2022/2022-11-pent-up-frustration-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/pent-up-frustration-2-index/) |
+| 2022-12-01 | Die Agony | verified | [EN](./puzzles/2022/2022-12-die-agony/README.en.md) | [中文](./puzzles/2022/2022-12-die-agony/README.zh-CN.md) | [Python](./puzzles/2022/2022-12-die-agony/solution.py) | [Tests](./puzzles/2022/2022-12-die-agony/test_solution.py) | [Official](https://www.janestreet.com/puzzles/die-agony-index/) |
 
 ### 2023
 

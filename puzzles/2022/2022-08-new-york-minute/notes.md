@@ -1,9 +1,7 @@
 # Research Notes — New York Minute
 
-## Status
+The grid is transcribed as text only; no official image is redistributed.
 
-No independent research has been recorded yet.
-
-## Copyright boundary
-
-Do not paste the official statement, images, or official solution here. Record original observations, assumptions, and reproducible checks only.
+The substitution was inferred from the unusual `μ`, the repeated lower-case
+symbols, and the "minute" wording.  The official page was consulted only after
+the cipher direction, SI-prefix chain, and answer extraction had been rebuilt.

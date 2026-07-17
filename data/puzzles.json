@@ -19,13 +19,13 @@
       "official_url": "https://www.janestreet.com/puzzles/block-party-4-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/block-party-4-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["constraint satisfaction", "grid puzzle", "backtracking"],
+      "difficulty": "advanced",
+      "solution_type": "constraint propagation and exact search",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Independent constraint-satisfaction search; every region and distance rule checked against the returned grid; post-derivation comparison with the official final value."
     },
     {
       "title": "Andy's Morning Stroll",
@@ -60,13 +60,13 @@
       "official_url": "https://www.janestreet.com/puzzles/new-york-minute-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/new-york-minute-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["word search", "metric prefixes", "substitution cipher", "extraction"],
+      "difficulty": "advanced",
+      "solution_type": "cipher reversal and exhaustive word-search verification",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Programmatic reversal of the metric-prefix substitution; unique placement checks for all 23 entries; deterministic extraction; post-derivation comparison with the official final location."
     },
     {
       "title": "Pair Dance 2",
@@ -78,13 +78,13 @@
       "official_url": "https://www.janestreet.com/puzzles/pair-dance-2-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/pair-dance-2-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["wordplay", "letter pairs", "distance tuples", "anagram"],
+      "difficulty": "intermediate",
+      "solution_type": "paired-letter distance analysis and marked extraction",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Programmatic verification that all 12 answers reproduce their tuples, deterministic marked-letter extraction, anagram multiset check, and independent recomputation of the final tuple."
     },
     {
       "title": "The Marshy Mess",
@@ -96,13 +96,13 @@
       "official_url": "https://www.janestreet.com/puzzles/the-marshy-mess-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/the-marshy-mess-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["Hashiwokakero", "constraint satisfaction", "bridge", "conditional probability", "combinatorics"],
+      "difficulty": "advanced",
+      "solution_type": "constraint solving and exact conditional probability",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Exhaustive constraint solving uniquely identifies all four altered clues and bridge layouts; doubled spans reproduce the extraction; two exact combinatorial derivations agree on the probability."
     },
     {
       "title": "'Pent-up' Frustration 2",
@@ -114,13 +114,13 @@
       "official_url": "https://www.janestreet.com/puzzles/pent-up-frustration-2-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/pent-up-frustration-2-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["computational geometry", "regular pentagons", "polyforms", "cyclotomic coordinates", "exhaustive search"],
+      "difficulty": "advanced",
+      "solution_type": "exact-state enumeration and geometric witness",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Exact-state breadth-first enumeration of all 27,501 relative placements within 16 joins establishes a lower bound; a validated nonoverlapping 17-pentagon witness attains it; the radical and published result agree."
     },
     {
       "title": "Die Agony",
@@ -132,13 +132,13 @@
       "official_url": "https://www.janestreet.com/puzzles/die-agony-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/die-agony-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["constraint search", "die orientation", "pathfinding", "exact arithmetic"],
+      "difficulty": "advanced",
+      "solution_type": "exact-arithmetic die-orientation path search",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Exhaustive exact-arithmetic search finds one consistent die labeling and one 32-move journey; deterministic replay checks every score, and the seven unvisited cells are summed independently."
     },
     {
       "title": "Lesses More",

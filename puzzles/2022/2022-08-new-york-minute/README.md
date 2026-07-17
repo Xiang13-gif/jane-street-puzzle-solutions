@@ -6,10 +6,10 @@
 
 ## Status
 
-- Solution status: not_started
-- Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Solution status: verified
+- Verification status: verified
+- Implementation: Python cipher and word-search verifier.
+- Test status: deterministic placement and extraction tests pass.
 
 ## Disclaimer
 
