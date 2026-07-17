@@ -7,11 +7,16 @@
   "slug": "knight-moves-5",
   "official_url": "https://www.janestreet.com/puzzles/knight-moves-5-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/knight-moves-5-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
+  "topics": [
+    "3-D knight graph",
+    "dynamic state space",
+    "exact rational arithmetic",
+    "optimization"
+  ],
+  "difficulty": "advanced",
+  "status": "researching",
   "verified": false,
-  "verification_method": "",
+  "verification_method": "Exact local 3-D knight and stationary-sinking rules are implemented and tested; no globally exhaustive search or necessary-sink optimality certificate has been established.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"

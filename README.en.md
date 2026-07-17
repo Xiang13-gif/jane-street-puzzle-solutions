@@ -8,13 +8,13 @@ An unofficial, reproducible archive of independently written English and Simplif
 ## Generated coverage and index
 
 - Total unique puzzles: 50
-- Solved: 4
-- Verified: 12
+- Solved: 5
+- Verified: 13
 - Partial: 1
-- Researching: 0
-- Not started: 33
+- Researching: 1
+- Not started: 30
 - Blocked: 0
-- Overall completion: 32.0%
+- Overall completion: 36.0%
 
 ### 2022
 
@@ -42,14 +42,14 @@ An unofficial, reproducible archive of independently written English and Simplif
 | 2023-08-01 | Single-Cross 2 | verified | [EN](./puzzles/2023/2023-08-single-cross-2/README.en.md) | [中文](./puzzles/2023/2023-08-single-cross-2/README.zh-CN.md) | [Python](./puzzles/2023/2023-08-single-cross-2/solution.py) | [Tests](./puzzles/2023/2023-08-single-cross-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/single-cross-2-index/) |
 | 2023-09-01 | Getting from a to b | solved | [EN](./puzzles/2023/2023-09-getting-from-a-to-b/README.en.md) | [中文](./puzzles/2023/2023-09-getting-from-a-to-b/README.zh-CN.md) | [Python](./puzzles/2023/2023-09-getting-from-a-to-b/solution.py) | [Tests](./puzzles/2023/2023-09-getting-from-a-to-b/test_solution.py) | [Official](https://www.janestreet.com/puzzles/getting-from-a-to-b-index/) |
 | 2023-10-01 | A Weird Tour | verified | [EN](./puzzles/2023/2023-10-a-weird-tour/README.en.md) | [中文](./puzzles/2023/2023-10-a-weird-tour/README.zh-CN.md) | [Python](./puzzles/2023/2023-10-a-weird-tour/solution.py) | [Tests](./puzzles/2023/2023-10-a-weird-tour/test_solution.py) | [Official](https://www.janestreet.com/puzzles/a-weird-tour-index/) |
-| 2023-11-01 | Knight Moves 5 | not_started | [EN](./puzzles/2023/2023-11-knight-moves-5/README.en.md) | [中文](./puzzles/2023/2023-11-knight-moves-5/README.zh-CN.md) | [Python](./puzzles/2023/2023-11-knight-moves-5/solution.py) | [Tests](./puzzles/2023/2023-11-knight-moves-5/test_solution.py) | [Official](https://www.janestreet.com/puzzles/knight-moves-5-index/) |
-| 2023-12-01 | Hall of Mirrors 2 | not_started | [EN](./puzzles/2023/2023-12-hall-of-mirrors-2/README.en.md) | [中文](./puzzles/2023/2023-12-hall-of-mirrors-2/README.zh-CN.md) | [Python](./puzzles/2023/2023-12-hall-of-mirrors-2/solution.py) | [Tests](./puzzles/2023/2023-12-hall-of-mirrors-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/hall-of-mirrors-2-index/) |
+| 2023-11-01 | Knight Moves 5 | researching | [EN](./puzzles/2023/2023-11-knight-moves-5/README.en.md) | [中文](./puzzles/2023/2023-11-knight-moves-5/README.zh-CN.md) | [Python](./puzzles/2023/2023-11-knight-moves-5/solution.py) | [Tests](./puzzles/2023/2023-11-knight-moves-5/test_solution.py) | [Official](https://www.janestreet.com/puzzles/knight-moves-5-index/) |
+| 2023-12-01 | Hall of Mirrors 2 | solved | [EN](./puzzles/2023/2023-12-hall-of-mirrors-2/README.en.md) | [中文](./puzzles/2023/2023-12-hall-of-mirrors-2/README.zh-CN.md) | [Python](./puzzles/2023/2023-12-hall-of-mirrors-2/solution.py) | [Tests](./puzzles/2023/2023-12-hall-of-mirrors-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/hall-of-mirrors-2-index/) |
 
 ### 2024
 
 | Date | Puzzle | Status | English | 中文 | Code | Tests | Official |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2024-01-01 | Some F Squares | not_started | [EN](./puzzles/2024/2024-01-some-f-squares/README.en.md) | [中文](./puzzles/2024/2024-01-some-f-squares/README.zh-CN.md) | [Python](./puzzles/2024/2024-01-some-f-squares/solution.py) | [Tests](./puzzles/2024/2024-01-some-f-squares/test_solution.py) | [Official](https://www.janestreet.com/puzzles/some-f-squares-index/) |
+| 2024-01-01 | Some F Squares | verified | [EN](./puzzles/2024/2024-01-some-f-squares/README.en.md) | [中文](./puzzles/2024/2024-01-some-f-squares/README.zh-CN.md) | [Python](./puzzles/2024/2024-01-some-f-squares/solution.py) | [Tests](./puzzles/2024/2024-01-some-f-squares/test_solution.py) | [Official](https://www.janestreet.com/puzzles/some-f-squares-index/) |
 | 2024-02-01 | Some Off Square | not_started | [EN](./puzzles/2024/2024-02-some-off-square/README.en.md) | [中文](./puzzles/2024/2024-02-some-off-square/README.zh-CN.md) | [Python](./puzzles/2024/2024-02-some-off-square/solution.py) | [Tests](./puzzles/2024/2024-02-some-off-square/test_solution.py) | [Official](https://www.janestreet.com/puzzles/some-off-square-index/) |
 | 2024-03-01 | Hooks 10 | not_started | [EN](./puzzles/2024/2024-03-hooks-10/README.en.md) | [中文](./puzzles/2024/2024-03-hooks-10/README.zh-CN.md) | [Python](./puzzles/2024/2024-03-hooks-10/solution.py) | [Tests](./puzzles/2024/2024-03-hooks-10/test_solution.py) | [Official](https://www.janestreet.com/puzzles/hooks-10-index/) |
 | 2024-04-01 | Robot Capture-the-Flag | not_started | [EN](./puzzles/2024/2024-04-robot-capture-the-flag/README.en.md) | [中文](./puzzles/2024/2024-04-robot-capture-the-flag/README.zh-CN.md) | [Python](./puzzles/2024/2024-04-robot-capture-the-flag/solution.py) | [Tests](./puzzles/2024/2024-04-robot-capture-the-flag/test_solution.py) | [Official](https://www.janestreet.com/puzzles/robot-capture-the-flag-index/) |
