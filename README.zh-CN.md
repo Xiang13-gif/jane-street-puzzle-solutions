@@ -9,12 +9,12 @@
 
 - 独立题目总数: 50
 - 已解出: 0
-- 已验证: 6
+- 已验证: 7
 - 部分完成: 0
 - 研究中: 0
-- 未开始: 44
+- 未开始: 43
 - 受阻: 0
-- 总体完成率: 12.0%
+- 总体完成率: 14.0%
 
 ### 2022
 
@@ -26,7 +26,7 @@
 | 2022-09-01 | Pair Dance 2 | verified | [EN](./puzzles/2022/2022-09-pair-dance-2/README.en.md) | [中文](./puzzles/2022/2022-09-pair-dance-2/README.zh-CN.md) | [Python](./puzzles/2022/2022-09-pair-dance-2/solution.py) | [Tests](./puzzles/2022/2022-09-pair-dance-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/pair-dance-2-index/) |
 | 2022-10-01 | The Marshy Mess | verified | [EN](./puzzles/2022/2022-10-the-marshy-mess/README.en.md) | [中文](./puzzles/2022/2022-10-the-marshy-mess/README.zh-CN.md) | [Python](./puzzles/2022/2022-10-the-marshy-mess/solution.py) | [Tests](./puzzles/2022/2022-10-the-marshy-mess/test_solution.py) | [Official](https://www.janestreet.com/puzzles/the-marshy-mess-index/) |
 | 2022-11-01 | 'Pent-up' Frustration 2 | verified | [EN](./puzzles/2022/2022-11-pent-up-frustration-2/README.en.md) | [中文](./puzzles/2022/2022-11-pent-up-frustration-2/README.zh-CN.md) | [Python](./puzzles/2022/2022-11-pent-up-frustration-2/solution.py) | [Tests](./puzzles/2022/2022-11-pent-up-frustration-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/pent-up-frustration-2-index/) |
-| 2022-12-01 | Die Agony | not_started | [EN](./puzzles/2022/2022-12-die-agony/README.en.md) | [中文](./puzzles/2022/2022-12-die-agony/README.zh-CN.md) | [Python](./puzzles/2022/2022-12-die-agony/solution.py) | [Tests](./puzzles/2022/2022-12-die-agony/test_solution.py) | [Official](https://www.janestreet.com/puzzles/die-agony-index/) |
+| 2022-12-01 | Die Agony | verified | [EN](./puzzles/2022/2022-12-die-agony/README.en.md) | [中文](./puzzles/2022/2022-12-die-agony/README.zh-CN.md) | [Python](./puzzles/2022/2022-12-die-agony/solution.py) | [Tests](./puzzles/2022/2022-12-die-agony/test_solution.py) | [Official](https://www.janestreet.com/puzzles/die-agony-index/) |
 
 ### 2023
 

@@ -6,10 +6,10 @@
 
 ## Status
 
-- Solution status: not_started
-- Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Solution status: verified
+- Verification status: verified
+- Implementation: exact-arithmetic die-orientation path search.
+- Test status: orientation, uniqueness, replay, and final-sum tests pass.
 
 ## Disclaimer
 

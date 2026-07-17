@@ -132,13 +132,13 @@
       "official_url": "https://www.janestreet.com/puzzles/die-agony-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/die-agony-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["constraint search", "die orientation", "pathfinding", "exact arithmetic"],
+      "difficulty": "advanced",
+      "solution_type": "exact-arithmetic die-orientation path search",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Exhaustive exact-arithmetic search finds one consistent die labeling and one 32-move journey; deterministic replay checks every score, and the seven unvisited cells are summed independently."
     },
     {
       "title": "Lesses More",
