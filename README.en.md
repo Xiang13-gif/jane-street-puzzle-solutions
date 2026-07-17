@@ -9,12 +9,12 @@ An unofficial, reproducible archive of independently written English and Simplif
 
 - Total unique puzzles: 50
 - Solved: 5
-- Verified: 13
+- Verified: 15
 - Partial: 1
-- Researching: 1
-- Not started: 30
+- Researching: 2
+- Not started: 27
 - Blocked: 0
-- Overall completion: 36.0%
+- Overall completion: 40.0%
 
 ### 2022
 
@@ -50,9 +50,9 @@ An unofficial, reproducible archive of independently written English and Simplif
 | Date | Puzzle | Status | English | 中文 | Code | Tests | Official |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2024-01-01 | Some F Squares | verified | [EN](./puzzles/2024/2024-01-some-f-squares/README.en.md) | [中文](./puzzles/2024/2024-01-some-f-squares/README.zh-CN.md) | [Python](./puzzles/2024/2024-01-some-f-squares/solution.py) | [Tests](./puzzles/2024/2024-01-some-f-squares/test_solution.py) | [Official](https://www.janestreet.com/puzzles/some-f-squares-index/) |
-| 2024-02-01 | Some Off Square | not_started | [EN](./puzzles/2024/2024-02-some-off-square/README.en.md) | [中文](./puzzles/2024/2024-02-some-off-square/README.zh-CN.md) | [Python](./puzzles/2024/2024-02-some-off-square/solution.py) | [Tests](./puzzles/2024/2024-02-some-off-square/test_solution.py) | [Official](https://www.janestreet.com/puzzles/some-off-square-index/) |
-| 2024-03-01 | Hooks 10 | not_started | [EN](./puzzles/2024/2024-03-hooks-10/README.en.md) | [中文](./puzzles/2024/2024-03-hooks-10/README.zh-CN.md) | [Python](./puzzles/2024/2024-03-hooks-10/solution.py) | [Tests](./puzzles/2024/2024-03-hooks-10/test_solution.py) | [Official](https://www.janestreet.com/puzzles/hooks-10-index/) |
-| 2024-04-01 | Robot Capture-the-Flag | not_started | [EN](./puzzles/2024/2024-04-robot-capture-the-flag/README.en.md) | [中文](./puzzles/2024/2024-04-robot-capture-the-flag/README.zh-CN.md) | [Python](./puzzles/2024/2024-04-robot-capture-the-flag/solution.py) | [Tests](./puzzles/2024/2024-04-robot-capture-the-flag/test_solution.py) | [Official](https://www.janestreet.com/puzzles/robot-capture-the-flag-index/) |
+| 2024-02-01 | Some Off Square | verified | [EN](./puzzles/2024/2024-02-some-off-square/README.en.md) | [中文](./puzzles/2024/2024-02-some-off-square/README.zh-CN.md) | [Python](./puzzles/2024/2024-02-some-off-square/solution.py) | [Tests](./puzzles/2024/2024-02-some-off-square/test_solution.py) | [Official](https://www.janestreet.com/puzzles/some-off-square-index/) |
+| 2024-03-01 | Hooks 10 | researching | [EN](./puzzles/2024/2024-03-hooks-10/README.en.md) | [中文](./puzzles/2024/2024-03-hooks-10/README.zh-CN.md) | [Python](./puzzles/2024/2024-03-hooks-10/solution.py) | [Tests](./puzzles/2024/2024-03-hooks-10/test_solution.py) | [Official](https://www.janestreet.com/puzzles/hooks-10-index/) |
+| 2024-04-01 | Robot Capture-the-Flag | verified | [EN](./puzzles/2024/2024-04-robot-capture-the-flag/README.en.md) | [中文](./puzzles/2024/2024-04-robot-capture-the-flag/README.zh-CN.md) | [Python](./puzzles/2024/2024-04-robot-capture-the-flag/solution.py) | [Tests](./puzzles/2024/2024-04-robot-capture-the-flag/test_solution.py) | [Official](https://www.janestreet.com/puzzles/robot-capture-the-flag-index/) |
 | 2024-05-01 | Number Cross 4 | not_started | [EN](./puzzles/2024/2024-05-number-cross-4/README.en.md) | [中文](./puzzles/2024/2024-05-number-cross-4/README.zh-CN.md) | [Python](./puzzles/2024/2024-05-number-cross-4/solution.py) | [Tests](./puzzles/2024/2024-05-number-cross-4/test_solution.py) | [Official](https://www.janestreet.com/puzzles/number-cross-4-index/) |
 | 2024-06-01 | Altered States 2 | not_started | [EN](./puzzles/2024/2024-06-altered-states-2/README.en.md) | [中文](./puzzles/2024/2024-06-altered-states-2/README.zh-CN.md) | [Python](./puzzles/2024/2024-06-altered-states-2/solution.py) | [Tests](./puzzles/2024/2024-06-altered-states-2/test_solution.py) | [Official](https://www.janestreet.com/puzzles/altered-states-2-index/) |
 | 2024-07-01 | Many Happy Returns | not_started | [EN](./puzzles/2024/2024-07-many-happy-returns/README.en.md) | [中文](./puzzles/2024/2024-07-many-happy-returns/README.zh-CN.md) | [Python](./puzzles/2024/2024-07-many-happy-returns/solution.py) | [Tests](./puzzles/2024/2024-07-many-happy-returns/test_solution.py) | [Official](https://www.janestreet.com/puzzles/many-happy-returns-index/) |

@@ -7,11 +7,16 @@
   "slug": "hooks-10",
   "official_url": "https://www.janestreet.com/puzzles/hooks-10-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/hooks-10-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
+  "topics": [
+    "L hooks",
+    "constraint satisfaction",
+    "grid logic",
+    "exact cover"
+  ],
+  "difficulty": "advanced",
+  "status": "researching",
   "verified": false,
-  "verification_method": "",
+  "verification_method": "Exact local hook geometry and connectivity rules are implemented and tested. A temporary direct constraint model was infeasible under its initial graphical interpretation; no global reconstruction or final answer has been certified.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"
