@@ -78,13 +78,13 @@
       "official_url": "https://www.janestreet.com/puzzles/pair-dance-2-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/pair-dance-2-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["wordplay", "letter pairs", "distance tuples", "anagram"],
+      "difficulty": "intermediate",
+      "solution_type": "paired-letter distance analysis and marked extraction",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Programmatic verification that all 12 answers reproduce their tuples, deterministic marked-letter extraction, anagram multiset check, and independent recomputation of the final tuple."
     },
     {
       "title": "The Marshy Mess",

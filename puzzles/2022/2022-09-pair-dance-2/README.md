@@ -6,10 +6,10 @@
 
 ## Status
 
-- Solution status: not_started
-- Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Solution status: verified
+- Verification status: verified
+- Implementation: Python paired-letter and extraction verifier.
+- Test status: deterministic clue, extraction, and final-tuple tests pass.
 
 ## Disclaimer
 
