@@ -7,11 +7,15 @@
   "slug": "some-off-square",
   "official_url": "https://www.janestreet.com/puzzles/some-off-square-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/some-off-square-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
-  "verified": false,
-  "verification_method": "",
+  "topics": [
+    "geometric probability",
+    "change of variables",
+    "exact integration"
+  ],
+  "difficulty": "intermediate",
+  "status": "verified",
+  "verified": true,
+  "verification_method": "Independent center/displacement change-of-variables derivation, direct geometric edge-case tests, and post-derivation agreement with the official final expression.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"

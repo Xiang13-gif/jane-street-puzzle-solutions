@@ -432,13 +432,17 @@
       "official_url": "https://www.janestreet.com/puzzles/some-off-square-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/some-off-square-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page3/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": [
+        "geometric probability",
+        "change of variables",
+        "exact integration"
+      ],
+      "difficulty": "intermediate",
+      "solution_type": "center/displacement transformation and exact geometric integral",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Independent center/displacement change-of-variables derivation, direct geometric edge-case tests, and post-derivation agreement with the official final expression."
     },
     {
       "title": "Hooks 10",
@@ -450,13 +454,18 @@
       "official_url": "https://www.janestreet.com/puzzles/hooks-10-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/hooks-10-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page3/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "researching",
+      "topics": [
+        "L hooks",
+        "constraint satisfaction",
+        "grid logic",
+        "exact cover"
+      ],
+      "difficulty": "advanced",
+      "solution_type": "local hook geometry; global reconstruction pending",
       "code_language": "python",
       "verified": false,
-      "verification_method": ""
+      "verification_method": "Exact local hook geometry and connectivity rules are implemented and tested. A temporary direct constraint model was infeasible under its initial graphical interpretation; no global reconstruction or final answer has been certified."
     },
     {
       "title": "Robot Capture-the-Flag",
@@ -468,13 +477,18 @@
       "official_url": "https://www.janestreet.com/puzzles/robot-capture-the-flag-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/robot-capture-the-flag-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page3/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": [
+        "game theory",
+        "geometric probability",
+        "minimax optimization",
+        "calculus"
+      ],
+      "difficulty": "advanced",
+      "solution_type": "conditional-angle minimax, exact radial integral, and bisection",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Independent conditional-angle optimization, closed-form radial integration, deterministic root solving, midpoint-quadrature cross-check, and post-derivation agreement with the official rounded probability."
     },
     {
       "title": "Number Cross 4",

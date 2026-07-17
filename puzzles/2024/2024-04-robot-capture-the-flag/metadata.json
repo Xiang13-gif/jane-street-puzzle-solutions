@@ -7,11 +7,16 @@
   "slug": "robot-capture-the-flag",
   "official_url": "https://www.janestreet.com/puzzles/robot-capture-the-flag-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/robot-capture-the-flag-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
-  "verified": false,
-  "verification_method": "",
+  "topics": [
+    "game theory",
+    "geometric probability",
+    "minimax optimization",
+    "calculus"
+  ],
+  "difficulty": "advanced",
+  "status": "verified",
+  "verified": true,
+  "verification_method": "Independent conditional-angle optimization, closed-form radial integration, deterministic root solving, midpoint-quadrature cross-check, and post-derivation agreement with the official rounded probability.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"
