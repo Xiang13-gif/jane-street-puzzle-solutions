@@ -114,13 +114,13 @@
       "official_url": "https://www.janestreet.com/puzzles/pent-up-frustration-2-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/pent-up-frustration-2-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["computational geometry", "regular pentagons", "polyforms", "cyclotomic coordinates", "exhaustive search"],
+      "difficulty": "advanced",
+      "solution_type": "exact-state enumeration and geometric witness",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Exact-state breadth-first enumeration of all 27,501 relative placements within 16 joins establishes a lower bound; a validated nonoverlapping 17-pentagon witness attains it; the radical and published result agree."
     },
     {
       "title": "Die Agony",
