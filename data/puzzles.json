@@ -96,13 +96,13 @@
       "official_url": "https://www.janestreet.com/puzzles/the-marshy-mess-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/the-marshy-mess-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page5/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "verified",
+      "topics": ["Hashiwokakero", "constraint satisfaction", "bridge", "conditional probability", "combinatorics"],
+      "difficulty": "advanced",
+      "solution_type": "constraint solving and exact conditional probability",
       "code_language": "python",
-      "verified": false,
-      "verification_method": ""
+      "verified": true,
+      "verification_method": "Exhaustive constraint solving uniquely identifies all four altered clues and bridge layouts; doubled spans reproduce the extraction; two exact combinatorial derivations agree on the probability."
     },
     {
       "title": "'Pent-up' Frustration 2",

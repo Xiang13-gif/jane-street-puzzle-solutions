@@ -6,10 +6,10 @@
 
 ## Status
 
-- Solution status: not_started
-- Verification status: not verified
-- Implementation: Python placeholder; see `solution.py`.
-- Test status: pending puzzle-specific research.
+- Solution status: verified
+- Verification status: verified
+- Implementation: Python Hashi repair solver and exact probability calculator.
+- Test status: deterministic uniqueness, extraction, and probability tests pass.
 
 ## Disclaimer
 
