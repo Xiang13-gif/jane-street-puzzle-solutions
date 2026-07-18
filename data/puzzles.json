@@ -500,13 +500,18 @@
       "official_url": "https://www.janestreet.com/puzzles/number-cross-4-index/",
       "canonical_url": "https://www.janestreet.com/puzzles/number-cross-4-index/",
       "archive_page": "https://www.janestreet.com/puzzles/archive/page3/",
-      "status": "not_started",
-      "topics": [],
-      "difficulty": "",
-      "solution_type": "",
+      "status": "researching",
+      "topics": [
+        "constraint satisfaction",
+        "graph coloring",
+        "number theory",
+        "grid logic"
+      ],
+      "difficulty": "advanced",
+      "solution_type": "local constraint model; compact global search pending",
       "code_language": "python",
       "verified": false,
-      "verification_method": ""
+      "verification_method": "Sparse-shading, row-run, and local region-adjacency rules are implemented and tested. A temporary image-derived exact model has not yet produced a certified global solution or final sum."
     },
     {
       "title": "Altered States 2",

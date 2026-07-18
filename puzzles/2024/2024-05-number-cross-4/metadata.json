@@ -7,11 +7,16 @@
   "slug": "number-cross-4",
   "official_url": "https://www.janestreet.com/puzzles/number-cross-4-index/",
   "canonical_url": "https://www.janestreet.com/puzzles/number-cross-4-index/",
-  "topics": [],
-  "difficulty": "",
-  "status": "not_started",
+  "topics": [
+    "constraint satisfaction",
+    "graph coloring",
+    "number theory",
+    "grid logic"
+  ],
+  "difficulty": "advanced",
+  "status": "researching",
   "verified": false,
-  "verification_method": "",
+  "verification_method": "Sparse-shading, row-run, and local region-adjacency rules are implemented and tested. A temporary image-derived exact model has not yet produced a certified global solution or final sum.",
   "language": "python",
   "english_solution": "README.en.md",
   "chinese_solution": "README.zh-CN.md"
